@@ -35,7 +35,7 @@ def root():
 def static(name):
     """
     Flask route function to serve static files under "/static/".
-    Less performant, but avoids the need for a seperate webserver.
+    Less performant, but avoids the need for a separate webserver.
     """
     return send_from_directory("static/", name)
 
